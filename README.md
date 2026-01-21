@@ -31,4 +31,4 @@ This script contains helper functions (e.g., process) that are imported and used
 - ATILF (2024). [*French Lexical Network (fr-LN)*](https://www.ortolang.fr/market/lexicons/lexical-system-fr/v3.1), v3.1, www.ortolang.fr.
 
 ## Citation
-Li Liu, François Lareau (2025). [Disentangling lexical and grammatical information in word embeddings](https://preview.aclanthology.org/iwcs-25-ingestion/2025.iwcs-1.29/). In *Proceedings of the 16th International Conference on Computational Semantics*, pages 331–340, Düsseldorf, Germany. Association for Computational Linguistics.
+Li Liu, François Lareau (2025). [Disentangling lexical and grammatical information in word embeddings](https://aclanthology.org/2025.iwcs-main.28.pdf). In *Proceedings of the 16th International Conference on Computational Semantics*, pages 331–340, Düsseldorf, Germany. Association for Computational Linguistics.
