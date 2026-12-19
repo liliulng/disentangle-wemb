@@ -512,7 +512,7 @@ def eval_flex(df, feature_name, n_repeat=10, pair_num=10000):
     print('\nEvaluation : flex')
     result_flex = flex_pair_eval(df, feature_name, pair_num=pair_num)
     print('\nEvaluation : random')
-    result_rdm = repeat_func(func=pair_eval, pair_num=pair_num, n_repeat=n_repeat, type='random', feature_name=feature_name, emb_type_before="word_emb", emb_type_after="word_lex", df=df)
+    result_rdm = repeat_func(func=pair_eval, pair_num=pair_num, n_repeat=n_repeat, type='random', feature_name=feature_name, emb_type_before="word_emb", emb_type_after="word_flex", df=df)
     return result_flex, result_rdm
 
 # Data preparation
